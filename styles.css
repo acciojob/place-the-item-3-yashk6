@@ -1,2 +1,19 @@
+.holder {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 20px;
+}
 
-/* Your CSS Code here. */
+.item {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background-color: #3498db;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
