@@ -1,7 +1,7 @@
 .holder {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-enenly;
+    justify-content: space-evenly;
     gap: 20px;
     padding: 20px;
 }
